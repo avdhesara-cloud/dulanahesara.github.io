@@ -422,3 +422,16 @@ img, video, iframe { max-width: 100%; }
     font-size: 0.85em;
     opacity: 0.85;
 }
+
+.hero__role {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.hero__role-main,
+.hero__role-degree {
+    display: block;
+    width: 100%;
+}

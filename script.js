@@ -11,195 +11,725 @@
      thumb: { src, fit: 'cover' | 'contain', pos: 'x% y%' }  (omit for a monogram tile)
      ===================================================================== */
   var ITEMS = [
-    /* ---------- Professional qualifications ---------- */
     {
-      id: 'slim', group: 'qual-pro', span: 6, glyph: 'PG',
-      title: 'Postgraduate Diploma in Marketing Management',
-      org: 'Sri Lanka Institute of Marketing (SLIM)',
-      period: '2026', chip: 'Professional qualification',
-      thumb: { src: 'slim-graduation.jpg', pos: '50% 22%' },
-      summary: 'A postgraduate qualification in marketing management, completed alongside my undergraduate degree.',
-      facts: [['Awarded by', 'Sri Lanka Institute of Marketing'], ['Completed', '2026'], ['Level', 'Postgraduate Diploma']],
-      body: ['Marketing is the second pillar of my career direction. This diploma builds the strategic and practical foundation for brand, audience and communication work, including the Dhack rebranding project.'],
-      gallery: [{ src: 'slim-graduation.jpg', caption: 'Graduation photograph, Sri Lanka Institute of Marketing (SLIM)' }]
+        "id": "bsc",
+        "group": "qual-all",
+        "span": 4,
+        "glyph": "BSc",
+        "title": "B.Sc. (Hons) in Business Information Systems",
+        "org": "University of Sri Jayewardenepura",
+        "period": "2025 – Present",
+        "chip": "Undergraduate degree",
+        "summary": "Currently pursuing a B.Sc. (Hons) in Business Information Systems at the University of Sri Jayewardenepura.",
+        "facts": [
+            [
+                "Degree",
+                "B.Sc. (Hons) in Business Information Systems"
+            ],
+            [
+                "Faculty",
+                "Faculty of Management Studies and Commerce"
+            ],
+            [
+                "Department",
+                "Department of Information Technology"
+            ],
+            [
+                "University",
+                "University of Sri Jayewardenepura"
+            ],
+            [
+                "Status",
+                "Current undergraduate"
+            ]
+        ],
+        "body": [
+            "My studies bring together business knowledge, information systems and technology, with an interest in using digital solutions to address business needs."
+        ],
+        "gallery": []
     },
     {
-      id: 'cmi', group: 'qual-pro', span: 6, glyph: 'CMI',
-      title: 'CMI Level 7 Diploma in Strategic Management and Leadership Practice',
-      org: 'Chartered Management Institute (CMI), United Kingdom',
-      period: '2026', chip: 'Professional qualification',
-      thumb: { src: 'cmi-fcmgr-badge.png', fit: 'contain' },
-      summary: 'A Level 7 leadership diploma from the UK’s Chartered Management Institute, together with the Foundation Chartered Manager (fCMgr) badge.',
-      facts: [['Qualification', 'CMI Level 7 Diploma in Strategic Management and Leadership Practice'], ['Credential', 'Foundation Chartered Manager (fCMgr)'], ['Awarded', '16 November 2026'], ['Awarding body', 'Chartered Management Institute (Royal Charter 2002)']],
-      body: ['This qualification is the backbone of my project and people-management direction, covering strategic thinking and leadership practice at postgraduate level.'],
-      gallery: [
-        { src: 'cmi-certificate.jpg', caption: 'CMI Level 7 Diploma certificate' },
-        { src: 'cmi-fcmgr-badge.png', caption: 'Foundation Chartered Manager (fCMgr) digital badge', badge: true }
-      ]
-    },
-
-    /* ---------- Academic ---------- */
-    {
-      id: 'bsc', group: 'qual-acad', span: 3, glyph: 'BSc',
-      title: 'B.Sc. (Hons) in Business Information Systems',
-      org: 'University of Sri Jayewardenepura',
-      period: '2025 – Present', chip: 'Undergraduate',
-      summary: 'Currently in my third year, studying how information systems and technology support better business decisions.',
-      facts: [['Degree', 'B.Sc. (Hons) in Business Information Systems'], ['Faculty', 'Management Studies and Commerce'], ['Department', 'Information Technology'], ['University', 'University of Sri Jayewardenepura'], ['Status', 'Third year, 2025 – Present']],
-      body: ['Alongside the degree I serve as Vice President of the Student Association of Information Technology (S@IT) and a member of the Rotaract Club of the University of Sri Jayewardenepura.'],
-      gallery: []
-    },
-    {
-      id: 'al', group: 'qual-acad', span: 3, glyph: 'A/L',
-      title: 'G.C.E. Advanced Level, Commerce Stream',
-      org: 'Ananda College, Colombo 10',
-      period: '2023', chip: 'Academic',
-      thumb: { src: 'nanaharasara.jpg', pos: '58% 30%' },
-      summary: 'Three A’s in the Commerce stream, recognised at the Nanaharasara award ceremony.',
-      facts: [['Accounting', 'A'], ['Economics', 'A'], ['Business Studies', 'A'], ['General English', 'A'], ['General Test', '62'], ['Z-Score', '1.8910'], ['District rank', '320'], ['Island rank', '1124']],
-      body: ['These results were recognised with the Nanaharasara award.'],
-      gallery: [{ src: 'nanaharasara.jpg', caption: 'Receiving the Nanaharasara award for three A’s at the Advanced Level' }]
-    },
-    {
-      id: 'esoft', group: 'qual-acad', span: 3, glyph: 'IT',
-      title: 'Diplomas in Information Technology and English',
-      org: 'ESOFT Metro Campus',
-      period: '2024', chip: 'Diplomas',
-      summary: 'Two diplomas completed in 2024, building technical fundamentals and professional English communication.',
-      facts: [['Diploma 1', 'Diploma in Information Technology'], ['Diploma 2', 'Diploma in English'], ['Institution', 'ESOFT Metro Campus'], ['Year', '2024']],
-      body: [],
-      gallery: []
+        "id": "slim",
+        "group": "qual-all",
+        "span": 4,
+        "glyph": "PG",
+        "title": "Postgraduate Diploma in Marketing Management",
+        "org": "Sri Lanka Institute of Marketing (SLIM)",
+        "period": "2024 – 2026",
+        "chip": "Professional qualification",
+        "thumb": {
+            "src": "slim-graduation.jpg",
+            "pos": "50% 22%"
+        },
+        "summary": "Completed the Postgraduate Diploma in Marketing Management offered by the Sri Lanka Institute of Marketing.",
+        "facts": [
+            [
+                "Qualification",
+                "Postgraduate Diploma in Marketing Management"
+            ],
+            [
+                "Institution",
+                "Sri Lanka Institute of Marketing (SLIM)"
+            ],
+            [
+                "Period",
+                "2024 – 2026"
+            ],
+            [
+                "Status",
+                "Completed"
+            ]
+        ],
+        "body": [
+            "This qualification strengthened my understanding of marketing management, brand development and customer-focused business practices."
+        ],
+        "gallery": [
+            {
+                "src": "slim-graduation.jpg",
+                "caption": "SLIM graduation photograph"
+            }
+        ]
     },
     {
-      id: 'ol', group: 'qual-acad', span: 3, glyph: 'O/L',
-      title: 'G.C.E. Ordinary Level',
-      org: 'Asoka College, Colombo 10',
-      period: '2020', chip: 'Academic',
-      summary: 'Nine A’s across all subjects.',
-      facts: [['Result', '9 A’s'], ['School', 'Asoka College, Colombo 10'], ['Year', '2020']],
-      body: [],
-      gallery: []
-    },
-
-    /* ---------- Leadership & events ---------- */
-    {
-      id: 'vp', group: 'lead', span: 6, glyph: 'VP',
-      title: 'Vice President',
-      org: 'Student Association of Information Technology (S@IT)',
-      period: '2026 – Present', chip: 'Executive board 2026/27',
-      thumb: { src: 'vice-president.jpg', pos: '50% 38%' },
-      summary: 'Elected Vice President of S@IT on the 2026/27 Executive Board.',
-      facts: [['Role', 'Vice President'], ['Association', 'Students’ Association, Department of Information Technology'], ['Faculty', 'Management Studies and Commerce, USJ'], ['Term', '2026/27'], ['Earlier', 'Member of S@IT, 2025 – 2026']],
-      body: ['S@IT brings students of the Department of Information Technology together through flagship events including Enliven, Sparsha and Dhack. As Vice President I sit on the executive board that steers that programme.'],
-      gallery: [{ src: 'vice-president.jpg', caption: 'S@IT Executive Board 2026/27 announcement' }]
-    },
-    {
-      id: 'enliven', group: 'lead', span: 6, glyph: 'E26',
-      title: 'Event Lead, Enliven ’26',
-      org: 'S@IT, welcome event for Business Information Systems students',
-      period: '2026', chip: 'Event leadership',
-      thumb: { src: 'enliven-frame.jpg', pos: '50% 30%' },
-      summary: 'Led Enliven ’26, the Business Information Systems welcome event organised by S@IT.',
-      facts: [['Role', 'Event Lead'], ['Event', 'Enliven ’26, BIS welcome'], ['Organiser', 'S@IT, University of Sri Jayewardenepura'], ['Year', '2026']],
-      body: ['Enliven welcomes new Business Information Systems students to the department. The 2026 edition used a playful ninja-turtle theme, carried through the entrance gateway, decorations and photo frame.'],
-      gallery: [
-        { src: 'enliven-gate.jpg', caption: 'The Enliven ’26 entrance gateway' },
-        { src: 'enliven-lamp.jpg', caption: 'Lighting the lamp at the opening of Enliven ’26' },
-        { src: 'enliven-frame.jpg', caption: 'At the Enliven ’26 photo frame' }
-      ]
-    },
-    {
-      id: 'sparsha', group: 'lead', span: 4, glyph: 'S26',
-      title: 'Crew Head, Sparsha ’26',
-      org: 'Event and Logistics crew, S@IT',
-      period: '2026', chip: 'Crew leadership',
-      thumb: { src: 'sparsha-crew.jpg', pos: '50% 40%' },
-      summary: 'Crew Head of the Event and Logistics team for Sparsha ’26.',
-      facts: [['Role', 'Crew Head'], ['Crew', 'Event and Logistics'], ['Event', 'Sparsha ’26'], ['Organiser', 'S@IT']],
-      body: ['I led the Event and Logistics crew as one of two crew heads, working with three team members.'],
-      gallery: [{ src: 'sparsha-crew.jpg', caption: 'Sparsha ’26 Event and Logistics crew' }]
+        "id": "cmi",
+        "group": "qual-all",
+        "span": 4,
+        "glyph": "CMI",
+        "title": "CMI Level 7 Qualification",
+        "org": "Chartered Management Institute (CMI), United Kingdom",
+        "period": "2026",
+        "chip": "Professional qualification",
+        "thumb": {
+            "src": "cmi-fcmgr-badge.png",
+            "fit": "contain"
+        },
+        "summary": "Completed the CMI Level 7 qualification and achieved Foundation Chartered Manager recognition.",
+        "facts": [
+            [
+                "Qualification",
+                "CMI Level 7"
+            ],
+            [
+                "Awarding body",
+                "Chartered Management Institute, United Kingdom"
+            ],
+            [
+                "Professional recognition",
+                "Foundation Chartered Manager (fCMgr)"
+            ]
+        ],
+        "body": [
+            "This qualification supports my interest in strategic management, leadership and project management."
+        ],
+        "gallery": [
+            {
+                "src": "cmi-certificate.jpg",
+                "caption": "CMI Level 7 certificate"
+            },
+            {
+                "src": "cmi-fcmgr-badge.png",
+                "caption": "Foundation Chartered Manager digital badge"
+            }
+        ]
     },
     {
-      id: 'dhack-crew', group: 'lead', span: 4, glyph: 'D26',
-      title: 'PR and Delegates Crew, Dhack ’26',
-      org: 'Dhack, The Ultimate Designathon Challenge',
-      period: '2026', chip: 'Crew member',
-      thumb: { src: 'dhack-crew.jpg', pos: '50% 12%' },
-      summary: 'Crew member in the Public Relations and Delegates team for Dhack ’26.',
-      facts: [['Role', 'Crew Member'], ['Crew', 'PR and Delegates'], ['Event', 'Dhack ’26 Designathon Challenge'], ['Date', '8 September 2026']],
-      body: ['A crew of twelve members and two crew heads supported the designathon’s public relations and delegate coordination. The event was hosted at the University of Sri Jayewardenepura.'],
-      gallery: [{ src: 'dhack-crew.jpg', caption: 'Dhack ’26 PR and Delegates crew' }]
+        "id": "dit",
+        "group": "qual-all",
+        "span": 4,
+        "glyph": "DIT",
+        "title": "Diploma in Information Technology",
+        "org": "ESOFT Metro Campus",
+        "period": "2024",
+        "chip": "Diploma",
+        "thumb": {
+            "src": "dit-certificate.webp",
+            "fit": "contain"
+        },
+        "summary": "Completed the Level 3 Diploma in Information Technology.",
+        "facts": [
+            [
+                "Qualification",
+                "Level 3 Diploma in Information Technology"
+            ],
+            [
+                "Institution",
+                "ESOFT Metro Campus / Skills & Education Group Awards"
+            ],
+            [
+                "Certificate date",
+                "16 January 2025"
+            ]
+        ],
+        "body": [
+            "This diploma provided a foundation in information technology."
+        ],
+        "gallery": [
+            {
+                "src": "dit-certificate.webp",
+                "caption": "Level 3 Diploma in Information Technology certificate"
+            },
+            {
+                "src": "diploma-graduation.webp",
+                "caption": "ESOFT annual award ceremony graduation photograph"
+            }
+        ]
     },
     {
-      id: 'rotaract', group: 'lead', span: 4, glyph: 'RC',
-      title: 'Member, Rotaract Club',
-      org: 'Rotaract Club of the University of Sri Jayewardenepura',
-      period: '2026 – Present', chip: 'Community service',
-      summary: 'Member of the university’s Rotaract Club, part of the global community-service network.',
-      facts: [['Role', 'Member'], ['Club', 'Rotaract Club of USJ'], ['Since', '2026']],
-      body: [],
-      gallery: []
-    },
-
-    /* ---------- Achievements ---------- */
-    {
-      id: 'dhack-award', group: 'award', span: 6, glyph: '2nd',
-      title: '2nd Runner Up, Rebranding Category',
-      org: 'Dhack ’26, The Ultimate Designathon Challenge',
-      period: '8 September 2026', chip: 'Team Revo',
-      thumb: { src: 'dhack-certificate.jpg', pos: '50% 8%' },
-      summary: 'Team Revo placed second runner up in the Rebranding category with a redesign of the SLTDA website.',
-      facts: [['Result', '2nd Runner Up, Rebranding category'], ['Team', 'Revo'], ['Project', 'SLTDA website redesign and rebranding'], ['Event', 'Dhack ’26 Designathon Challenge'], ['Date', '8 September 2026'], ['Venue', 'University of Sri Jayewardenepura']],
-      body: ['The certificate recognises excellence and outstanding performance in presenting an improved and refined version of an existing concept. It is signed by Dr. C. R. Peiris, Head of the Department of Information Technology, and Gayathri Banneheka, Chief Technology Officer of Kapruka Holdings PLC.'],
-      gallery: [
-        { src: 'dhack-certificate.jpg', caption: 'Certificate of Achievement, Dhack ’26 (straightened and colour-corrected scan of my photograph)' },
-        { src: 'dhack-certificate-venue.jpg', caption: 'The certificate in the hall at the University of Sri Jayewardenepura' }
-      ]
-    },
-    {
-      id: 'nanaharasara', group: 'award', span: 6, glyph: 'A/L',
-      title: 'Nanaharasara Award',
-      org: 'Recognition for three A’s at the G.C.E. Advanced Level',
-      period: 'Academic award', chip: 'Academic achievement',
-      thumb: { src: 'nanaharasara.jpg', pos: '58% 30%' },
-      summary: 'Honoured at the Nanaharasara ceremony for achieving three A’s in the Commerce stream.',
-      facts: [['Award', 'Nanaharasara'], ['For', 'Three A’s, G.C.E. Advanced Level'], ['Stream', 'Commerce'], ['School', 'Ananda College, Colombo 10']],
-      body: ['Accounting, Economics and Business Studies were each graded A, with a further A in General English.'],
-      gallery: [{ src: 'nanaharasara.jpg', caption: 'Receiving the award at the Nanaharasara ceremony' }]
-    },
-
-    /* ---------- Projects ---------- */
-    {
-      id: 'sltda', group: 'proj', span: 4, glyph: 'UX',
-      title: 'SLTDA Website Redesign',
-      org: 'Rebranding project with Team Revo',
-      period: '2026', chip: 'Branding & digital',
-      summary: 'A team redesign of the Sri Lanka Tourism Development Authority website, focused on user experience, navigation and visual identity.',
-      facts: [['Team', 'Revo'], ['Focus', 'User experience, navigation, visual identity'], ['Tool', 'Figma'], ['Result', '2nd Runner Up, Rebranding, Dhack ’26']],
-      body: ['The brief was to present an improved and refined version of an existing concept. The project earned second runner up in the Rebranding category at Dhack ’26.'],
-      gallery: [{ src: 'dhack-certificate.jpg', caption: 'Certificate of Achievement for the rebranding project' }]
+        "id": "die",
+        "group": "qual-all",
+        "span": 4,
+        "glyph": "DIE",
+        "title": "Diploma in English",
+        "org": "ESOFT Metro Campus",
+        "period": "2025",
+        "chip": "Diploma",
+        "thumb": {
+            "src": "die-certificate.webp",
+            "fit": "contain"
+        },
+        "summary": "Successfully completed the Diploma in English at ESOFT Metro Campus.",
+        "facts": [
+            [
+                "Qualification",
+                "Diploma in English"
+            ],
+            [
+                "Institution",
+                "ESOFT Metro Campus"
+            ],
+            [
+                "Award date",
+                "23 February 2025"
+            ]
+        ],
+        "body": [
+            "This diploma supported the development of English language and communication skills."
+        ],
+        "gallery": [
+            {
+                "src": "die-certificate.webp",
+                "caption": "Diploma in English certificate"
+            },
+            {
+                "src": "diploma-graduation.webp",
+                "caption": "ESOFT annual award ceremony graduation photograph"
+            }
+        ]
     },
     {
-      id: 'agribid', group: 'proj', span: 4, glyph: 'CAB',
-      title: 'CeylonAgriBid',
-      org: 'Smart agricultural bidding platform',
-      period: '2026', chip: 'Team project',
-      summary: 'A platform that connects farmers and buyers through auctions and bidding.',
-      facts: [['Type', 'Team project'], ['Scope', 'Farmer and buyer management, product listings, auctions, bids, orders, deliveries, reviews'], ['Built with', 'PHP, Java, HTML, CSS, SQL']],
-      body: ['CeylonAgriBid covers the full journey from listing a product to delivery and review, bringing farmers and buyers into one marketplace.'],
-      gallery: []
+        "id": "al",
+        "group": "qual-all",
+        "span": 4,
+        "glyph": "A/L",
+        "title": "G.C.E. Advanced Level",
+        "org": "Ananda College, Colombo 10",
+        "period": "2023",
+        "chip": "Academic qualification",
+        "thumb": {
+            "src": "gce-advanced-level.jpeg",
+            "fit": "contain"
+        },
+        "summary": "Completed the G.C.E. Advanced Level examination in the Commerce stream.",
+        "facts": [
+            [
+                "Year",
+                "2023"
+            ],
+            [
+                "Stream",
+                "Commerce"
+            ],
+            [
+                "Accounting",
+                "A"
+            ],
+            [
+                "Economics",
+                "A"
+            ],
+            [
+                "Business Studies",
+                "A"
+            ],
+            [
+                "General English",
+                "A"
+            ],
+            [
+                "School",
+                "Ananda College, Colombo 10"
+            ]
+        ],
+        "body": [
+            "The official Department of Examinations statement is available to view in the certificate gallery."
+        ],
+        "gallery": [
+            {
+                "src": "gce-advanced-level.jpeg",
+                "caption": "Official G.C.E. Advanced Level certificate"
+            }
+        ]
     },
     {
-      id: 'guideme', group: 'proj', span: 4, glyph: 'GML',
-      title: 'Guide Me Lanka',
-      org: 'Smart tourism platform',
-      period: '2026', chip: 'Team project',
-      summary: 'A smart tourism platform offering AI-powered trip planning and personalised recommendations across Sri Lanka.',
-      facts: [['Type', 'Team project'], ['Scope', 'AI-powered trip planning, personalised recommendations, travel services'], ['Built with', 'Python, Streamlit']],
-      body: ['Guide Me Lanka helps travellers plan a trip around their own interests, bringing recommendations and convenient travel services into one place.'],
-      gallery: []
+        "id": "ol",
+        "group": "qual-all",
+        "span": 4,
+        "glyph": "O/L",
+        "title": "G.C.E. Ordinary Level",
+        "org": "Ashoka College, Colombo 10",
+        "period": "2020",
+        "chip": "Academic qualification",
+        "thumb": {
+            "src": "gce-ordinary-level.jpeg",
+            "fit": "contain"
+        },
+        "summary": "Completed the G.C.E. Ordinary Level examination with nine A passes.",
+        "facts": [
+            [
+                "Year",
+                "2020"
+            ],
+            [
+                "Result",
+                "Nine A passes"
+            ],
+            [
+                "School",
+                "Ashoka College, Colombo 10"
+            ]
+        ],
+        "body": [
+            "The official Department of Examinations statement is available to view in the certificate gallery."
+        ],
+        "gallery": [
+            {
+                "src": "gce-ordinary-level.jpeg",
+                "caption": "Official G.C.E. Ordinary Level certificate"
+            }
+        ]
+    },
+    {
+        "id": "vp",
+        "group": "lead",
+        "span": 6,
+        "glyph": "VP",
+        "title": "Vice President",
+        "org": "Student Association of Information Technology (S@IT), University of Sri Jayewardenepura",
+        "period": "2026 – Present",
+        "chip": "Student leadership",
+        "thumb": {
+            "src": "vice-president.jpg",
+            "pos": "50% 38%"
+        },
+        "summary": "Serving as Vice President of the Student Association of Information Technology.",
+        "facts": [
+            [
+                "Role",
+                "Vice President"
+            ],
+            [
+                "Association",
+                "Student Association of Information Technology (S@IT)"
+            ],
+            [
+                "University",
+                "University of Sri Jayewardenepura"
+            ]
+        ],
+        "body": [
+            "Contribute to student representation, coordination and the activities of the Department of Information Technology student association."
+        ],
+        "gallery": [
+            {
+                "src": "vice-president.jpg",
+                "caption": "S@IT Executive Board"
+            }
+        ]
+    },
+    {
+        "id": "enliven",
+        "group": "lead",
+        "span": 6,
+        "glyph": "E26",
+        "title": "Event Lead, Enliven ’26",
+        "org": "S@IT — welcome event for new Business Information Systems students",
+        "period": "2026",
+        "chip": "Event leadership",
+        "thumb": {
+            "src": "enliven-frame.jpg",
+            "pos": "50% 30%"
+        },
+        "summary": "Took the lead in coordinating the Enliven ’26 welcome event for new students.",
+        "facts": [
+            [
+                "Role",
+                "Event Lead"
+            ],
+            [
+                "Event",
+                "Enliven ’26"
+            ],
+            [
+                "Organiser",
+                "S@IT, University of Sri Jayewardenepura"
+            ]
+        ],
+        "body": [
+            "Helped guide the organising team and coordinate the welcome event for incoming Business Information Systems students."
+        ],
+        "gallery": [
+            {
+                "src": "enliven-gate.jpg",
+                "caption": "Enliven ’26 entrance gateway"
+            },
+            {
+                "src": "enliven-lamp.jpg",
+                "caption": "Opening ceremony"
+            },
+            {
+                "src": "enliven-frame.jpg",
+                "caption": "Enliven ’26 photo frame"
+            }
+        ]
+    },
+    {
+        "id": "sparsha",
+        "group": "lead",
+        "span": 4,
+        "glyph": "S26",
+        "title": "Crew Head, Sparsha ’26",
+        "org": "S@IT",
+        "period": "2026",
+        "chip": "Crew leadership",
+        "thumb": {
+            "src": "sparsha-crew.jpg",
+            "pos": "50% 40%"
+        },
+        "summary": "Served as a crew head for Sparsha ’26.",
+        "facts": [
+            [
+                "Role",
+                "Crew Head"
+            ],
+            [
+                "Event",
+                "Sparsha ’26"
+            ],
+            [
+                "Organiser",
+                "S@IT"
+            ]
+        ],
+        "body": [
+            "Worked with the event crew to support the successful delivery of Sparsha ’26."
+        ],
+        "gallery": [
+            {
+                "src": "sparsha-crew.jpg",
+                "caption": "Sparsha ’26 crew"
+            }
+        ]
+    },
+    {
+        "id": "dhack-crew",
+        "group": "lead",
+        "span": 4,
+        "glyph": "D26",
+        "title": "PR & Delegates Crew, DHack ’26",
+        "org": "The Ultimate Designathon Challenge",
+        "period": "2026",
+        "chip": "Event contribution",
+        "thumb": {
+            "src": "dhack-crew.jpg",
+            "pos": "50% 12%"
+        },
+        "summary": "Contributed to the Public Relations and Delegates crew for DHack ’26.",
+        "facts": [
+            [
+                "Role",
+                "Crew member"
+            ],
+            [
+                "Crew",
+                "PR and Delegates"
+            ],
+            [
+                "Event",
+                "DHack ’26"
+            ]
+        ],
+        "body": [
+            "Supported public relations and delegate coordination for the designathon."
+        ],
+        "gallery": [
+            {
+                "src": "dhack-crew.jpg",
+                "caption": "DHack ’26 PR and Delegates crew"
+            }
+        ]
+    },
+    {
+        "id": "rotaract",
+        "group": "lead",
+        "span": 4,
+        "glyph": "RC",
+        "title": "Member, Rotaract Club",
+        "org": "Rotaract Club of the University of Sri Jayewardenepura",
+        "period": "2026 – Present",
+        "chip": "Community involvement",
+        "summary": "Member of the Rotaract Club of the University of Sri Jayewardenepura.",
+        "facts": [
+            [
+                "Role",
+                "Member"
+            ],
+            [
+                "Club",
+                "Rotaract Club of the University of Sri Jayewardenepura"
+            ]
+        ],
+        "body": [],
+        "gallery": []
+    },
+    {
+        "id": "guideme",
+        "group": "proj",
+        "span": 12,
+        "glyph": "GML",
+        "title": "Guide Me Lanka",
+        "org": "Smart Tourism & Travel Planning Platform",
+        "period": "2026",
+        "chip": "Featured team project",
+        "thumb": {
+            "src": "project-guide-me-lanka.jpeg",
+            "pos": "50% 35%"
+        },
+        "summary": "A smart tourism platform designed to help visitors discover Sri Lanka and plan trips more effectively while connecting them with local tourism providers.",
+        "facts": [
+            [
+                "Project role",
+                "Team project"
+            ],
+            [
+                "Platform",
+                "Python and Streamlit"
+            ],
+            [
+                "User groups",
+                "Travellers, hotels, restaurants and vehicle providers"
+            ],
+            [
+                "Key features",
+                "Destination discovery, accommodation and restaurant search, vehicle services, maps, budget planner, wishlist and reviews"
+            ],
+            [
+                "Additional features",
+                "AI trip planning, recommendations, weather and event alerts, travel assistant chatbot"
+            ],
+            [
+                "Social impact",
+                "Supports local tourism businesses and SDG 8: Decent Work and Economic Growth"
+            ]
+        ],
+        "body": [
+            "Guide Me Lanka is the main project featured in this portfolio. It brings travel discovery and planning tools together while helping connect tourists with local service providers."
+        ],
+        "gallery": [
+            {
+                "src": "project-guide-me-lanka.jpeg",
+                "caption": "Guide Me Lanka — Smart Tourism & Travel Planning Platform"
+            }
+        ]
+    },
+    {
+        "id": "agribid",
+        "group": "proj",
+        "span": 6,
+        "glyph": "CAB",
+        "title": "Ceylon AgriBid",
+        "org": "Smart Agricultural Bidding Platform",
+        "period": "2026",
+        "chip": "Team project",
+        "thumb": {
+            "src": "project-ceylon-agribid.jpeg",
+            "pos": "50% 35%"
+        },
+        "summary": "An online agricultural marketplace connecting farmers and buyers through product listings and bidding.",
+        "facts": [
+            [
+                "Project role",
+                "Team project"
+            ],
+            [
+                "Technology",
+                "PHP, MySQL, HTML, CSS and JavaScript"
+            ],
+            [
+                "User roles",
+                "Farmer, Buyer, Transporter and Admin"
+            ],
+            [
+                "Core features",
+                "Crop listings, online auctions, bidding, order and delivery coordination"
+            ],
+            [
+                "Additional features",
+                "Weather information with AI-generated summaries and reviews"
+            ]
+        ],
+        "body": [
+            "Ceylon AgriBid supports the agricultural trading process by bringing farmers, buyers and transport providers into one online platform."
+        ],
+        "gallery": [
+            {
+                "src": "project-ceylon-agribid.jpeg",
+                "caption": "Ceylon AgriBid — Smart Agricultural Bidding Platform"
+            }
+        ]
+    },
+    {
+        "id": "sltda",
+        "group": "proj",
+        "span": 6,
+        "glyph": "UX",
+        "title": "SLTDA Website Redesign",
+        "org": "Sri Lanka Tourism Development Authority — DHack ’26 Rebranding Category",
+        "period": "2026",
+        "chip": "Team project · 2nd Runner Up",
+        "thumb": {
+            "src": "project-sltda.jpeg",
+            "pos": "50% 35%"
+        },
+        "summary": "A redesign concept for the Sri Lanka Tourism Development Authority website, focused on a clearer, more accessible tourism information experience.",
+        "facts": [
+            [
+                "Project role",
+                "Team project with Team Revo"
+            ],
+            [
+                "Category",
+                "Rebranding"
+            ],
+            [
+                "Result",
+                "2nd Runner Up, DHack ’26"
+            ],
+            [
+                "Audience pathways",
+                "Tourists, tourism businesses, investors, researchers, government and partners"
+            ],
+            [
+                "Design direction",
+                "Government-inspired green, navy and gold visual identity"
+            ],
+            [
+                "Purpose",
+                "Tourism information and resources; not a travel booking website"
+            ]
+        ],
+        "body": [
+            "The concept brings key tourism information and resources together in a modern responsive website experience."
+        ],
+        "gallery": [
+            {
+                "src": "project-sltda.jpeg",
+                "caption": "SLTDA Website Redesign — DHack ’26 Rebranding project"
+            },
+            {
+                "src": "dhack-certificate.jpg",
+                "caption": "DHack ’26 Rebranding Category certificate"
+            }
+        ]
+    },
+    {
+        "id": "dhack-award",
+        "group": "award",
+        "span": 6,
+        "glyph": "2nd",
+        "title": "2nd Runner Up — Rebranding Category",
+        "org": "DHack ’26, The Ultimate Designathon Challenge",
+        "period": "2026",
+        "chip": "Team Revo",
+        "thumb": {
+            "src": "dhack-certificate.jpg",
+            "pos": "50% 8%"
+        },
+        "summary": "Team Revo achieved 2nd Runner Up in the Rebranding Category for the SLTDA website redesign project.",
+        "facts": [
+            [
+                "Result",
+                "2nd Runner Up"
+            ],
+            [
+                "Category",
+                "Rebranding"
+            ],
+            [
+                "Project",
+                "SLTDA Website Redesign"
+            ],
+            [
+                "Team",
+                "Team Revo"
+            ],
+            [
+                "Event",
+                "DHack ’26"
+            ]
+        ],
+        "body": [
+            "Recognition for the team's rebranding concept and presentation."
+        ],
+        "gallery": [
+            {
+                "src": "dhack-certificate.jpg",
+                "caption": "DHack ’26 Certificate of Achievement"
+            },
+            {
+                "src": "dhack-certificate-venue.jpg",
+                "caption": "Certificate at the event venue"
+            }
+        ]
+    },
+    {
+        "id": "nanaharasara",
+        "group": "award",
+        "span": 6,
+        "glyph": "A/L",
+        "title": "Nanaharasara Award",
+        "org": "Academic recognition for G.C.E. Advanced Level results",
+        "period": "2023",
+        "chip": "Academic achievement",
+        "thumb": {
+            "src": "nanaharasara.jpg",
+            "pos": "58% 30%"
+        },
+        "summary": "Recognised at the Nanaharasara ceremony for strong Advanced Level results.",
+        "facts": [
+            [
+                "Recognition",
+                "Nanaharasara Award"
+            ],
+            [
+                "School",
+                "Ananda College, Colombo 10"
+            ],
+            [
+                "Stream",
+                "Commerce"
+            ]
+        ],
+        "body": [
+            "Recognition received at the Nanaharasara ceremony."
+        ],
+        "gallery": [
+            {
+                "src": "nanaharasara.jpg",
+                "caption": "Nanaharasara award ceremony"
+            }
+        ]
     }
-  ];
+];
 
   var byId = {};
   ITEMS.forEach(function (it) { byId[it.id] = it; });

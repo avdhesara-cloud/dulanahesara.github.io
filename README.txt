@@ -1,35 +1,16 @@
-DULANA HESARA - PORTFOLIO WEBSITE
-=================================
+DULANA HESARA — PORTFOLIO WEBSITE
 
-HOW TO VIEW
-  Unzip, then double-click index.html. No installation needed.
-  (Internet is only used for the web fonts; the site still works offline.)
+This archive preserves the original Hesara portfolio website design and updates its content and images.
 
-HOW IT WORKS
-  The homepage shows your qualifications, leadership, achievements and projects.
-  Click any card to open its details and photo gallery (arrow keys switch photos,
-  "Enlarge" opens a full-screen view, Esc closes).
-this is edit
+PREVIEW
+1. Extract the ZIP file.
+2. Open the Hesara folder.
+3. Double-click index.html.
 
-FILES
-  index.html      Page structure
-  styles.css      Design (colours are at the top, in :root)
-  script.js       All content (the ITEMS list), gallery and menu logic
-  assets/img/     All photographs, certificate and badge
+PUBLISH WITH GITHUB PAGES
+1. Create or open your GitHub repository.
+2. Upload the contents inside the Hesara folder (index.html, styles.css, script.js and assets).
+3. In repository Settings > Pages, select Deploy from a branch.
+4. Select the main branch and the root folder, then save.
 
-EDIT CONTENT
-  Open script.js and edit the ITEMS list near the top: titles, dates, facts,
-  descriptions and which photos each item shows. Add a new object to add a card.
-  To add photos: put the file in assets/img/ and add it to that item's gallery.
-
-PUBLISH FOR FREE
-  Netlify Drop (drag this folder to https://app.netlify.com/drop), GitHub Pages,
-  Cloudflare Pages or Vercel all work with this plain folder.
-
-TO DO
-  - LinkedIn: in index.html find id="linkedin" and paste your exact profile URL.
-
-PRIVACY
-  The CMI certificate image shows your learner and certificate numbers. Your CMI
-  transcript is NOT included. Date of birth, address and referee details are not
-  on the site.
+The website uses the original visual style and includes responsive navigation, animated section reveals, qualification tiles with photo galleries, project galleries and a contact form that opens the visitor's email application.

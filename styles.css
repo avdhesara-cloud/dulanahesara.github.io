@@ -280,3 +280,107 @@ button { font: inherit; color: inherit; }
   .reveal { opacity: 1; transform: none; }
 }
 @media print { .nav, .scroll, .hero__bg, .form, .modal, .lightbox { display: none !important; } .reveal { opacity: 1; transform: none; } }
+
+
+/* ============ Mobile reliability and responsive refinements ============ */
+html, body { width: 100%; max-width: 100%; overflow-x: clip; }
+.wrap, .hero__inner, .section, .grid, .pillars, .contact__grid { min-width: 0; }
+.hero__text, .hero__photo, .pillar, .card, .modal__panel, .modal__info { min-width: 0; }
+.hero__role, .hero__lead, .pillar p, .card p, .body p, .facts dd {
+  overflow-wrap: anywhere;
+}
+img, video, iframe { max-width: 100%; }
+.card__body, .card__title, .card__org, .thumb { min-width: 0; }
+.card__title { overflow-wrap: anywhere; }
+.nav__toggle { -webkit-tap-highlight-color: transparent; }
+
+@media (max-width: 1020px) {
+  .hero { min-height: auto; }
+  .hero__inner { gap: 42px; }
+  .hero__text { width: 100%; }
+  .hero__photo { max-width: 430px; }
+  .float--a { right: -8px; }
+  .float--b { left: -8px; }
+  .grid { gap: 20px; }
+}
+
+@media (max-width: 860px) {
+  .nav { padding: 12px 0; }
+  .nav__inner { gap: 12px; }
+  .brand { min-width: 0; }
+  .brand__name { font-size: 19px; }
+  .nav__toggle { display: block; flex: 0 0 44px; z-index: 102; }
+  .nav__links {
+    z-index: 101;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: auto;
+    width: min(340px, 86vw);
+    max-width: 100%;
+    height: 100dvh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: max(88px, env(safe-area-inset-top) + 72px) 28px max(28px, env(safe-area-inset-bottom));
+    background: rgba(12, 26, 46, .98);
+  }
+  .nav__links a { display: block; }
+  .hero { padding: 112px 0 76px; }
+  .hero__inner { grid-template-columns: minmax(0, 1fr); }
+  .pillars, .contact__grid { grid-template-columns: minmax(0, 1fr); }
+  .card, .card--s3 { grid-column: span 6; }
+  .modal { overflow-y: auto; }
+  .modal__panel { width: 100%; }
+}
+
+@media (max-width: 640px) {
+  .wrap { width: calc(100% - 32px); }
+  .section { padding: 68px 0; }
+  .head { margin-bottom: 34px; }
+  .head h2 { font-size: clamp(2rem, 9vw, 2.8rem); }
+  .head__lead { font-size: .98rem; }
+  .hero { padding: 104px 0 64px; }
+  .hero__inner { gap: 34px; }
+  .hero h1 { font-size: clamp(3.4rem, 17vw, 5.2rem); }
+  .hero__role { font-size: clamp(1.45rem, 7vw, 2rem); line-height: 1.18; }
+  .hero__lead { font-size: .98rem; }
+  .hero__actions { gap: 10px; margin-bottom: 28px; }
+  .hero__actions .btn { justify-content: center; padding: 12px 18px; font-size: 13px; }
+  .creds { gap: 8px; padding-top: 20px; }
+  .creds li { flex: 1 1 135px; min-width: 0; }
+  .creds a { height: 100%; padding: 11px 12px; }
+  .hero__photo { width: min(310px, 76vw); }
+  .float--a { right: -5px; top: 10%; padding: 10px 13px; }
+  .float--b { left: -5px; width: 92px; padding: 9px; }
+  .scroll { display: none; }
+  .pillars { gap: 16px; }
+  .pillar { padding: 30px 22px; border-radius: 20px; }
+  .pillar h3 { font-size: clamp(1.7rem, 8vw, 2.05rem); padding-right: 42px; }
+  .pillar__no { font-size: 4rem; right: 18px; top: 12px; }
+  .card, .card--s3 { grid-column: 1 / -1; }
+  .grid { gap: 18px; }
+  .thumb { aspect-ratio: 16 / 10; }
+  .footer__inner { flex-direction: column; gap: 8px; }
+  .modal { padding: 0; }
+  .modal__panel { max-height: 96dvh; border-radius: 18px 18px 0 0; }
+  .modal__media { padding: 12px; }
+  .stage { height: 38dvh; min-height: 210px; }
+  .modal__info { padding: 24px 18px 22px; }
+  .facts div { grid-template-columns: minmax(0, 1fr); }
+  .thumbs button { width: 62px; height: 48px; }
+  .lightbox { padding: 12px; }
+}
+
+/* Keep content readable even if a mobile browser delays or blocks the reveal observer.
+   A short entrance animation preserves the polished motion without leaving text invisible. */
+@media (max-width: 860px) {
+  .reveal { opacity: 1; transform: none; animation: mobileContentIn .65s ease-out both; }
+  @keyframes mobileContentIn {
+    from { opacity: .25; transform: translateY(12px); }
+    to { opacity: 1; transform: none; }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  @keyframes mobileContentIn { from, to { opacity: 1; transform: none; } }
+  .reveal { animation: none !important; opacity: 1; transform: none; }
+}

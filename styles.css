@@ -407,3 +407,18 @@ img, video, iframe { max-width: 100%; }
     white-space: nowrap;
   }
 }
+
+.hero__role {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.hero__role span:first-child {
+    font-size: 1em;
+}
+
+.hero__role span:last-child {
+    font-size: 0.85em;
+    opacity: 0.85;
+}

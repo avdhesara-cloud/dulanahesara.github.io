@@ -9,6 +9,7 @@ HOW IT WORKS
   The homepage shows your qualifications, leadership, achievements and projects.
   Click any card to open its details and photo gallery (arrow keys switch photos,
   "Enlarge" opens a full-screen view, Esc closes).
+this is edit
 
 FILES
   index.html      Page structure
